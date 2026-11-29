@@ -26,6 +26,7 @@ A Flask web application for hiding text payloads inside RGB images using Least S
 .
 ├── LeastSignificantBit.py  # Flask app, LSB logic, routes, and embedded UI
 ├── README.md               # Project documentation
+├── requirements.txt        # Python package dependencies
 └── .gitattributes          # Git text-file and line-ending configuration
 ```
 
@@ -70,7 +71,7 @@ source .venv/bin/activate
 Install the dependencies:
 
 ```bash
-pip install flask pillow
+pip install -r requirements.txt
 ```
 
 ## Run the Application
