@@ -1,4 +1,4 @@
-I’m inspecting the repository structure and source files before drafting the README.I’ll add a README that reflects the actual Flask/Pillow implementation and is ready to commit to `main`.# LSB Steganography
+# LSB Steganography
 
 A Flask web application for hiding text payloads inside RGB images using Least Significant Bit (LSB) steganography. It provides separate workflows for embedding and extracting messages while keeping image processing in memory.
 
@@ -25,6 +25,8 @@ A Flask web application for hiding text payloads inside RGB images using Least S
 ```text
 .
 ├── LeastSignificantBit.py  # Flask app, LSB logic, routes, and embedded UI
+├── README.md               # Project documentation
+├── requirements.txt        # Python package dependencies
 └── .gitattributes          # Git text-file and line-ending configuration
 ```
 
@@ -69,7 +71,7 @@ source .venv/bin/activate
 Install the dependencies:
 
 ```bash
-pip install flask pillow
+pip install -r requirements.txt
 ```
 
 ## Run the Application
